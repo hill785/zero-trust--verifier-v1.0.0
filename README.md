@@ -7,8 +7,8 @@
 **Studio:** Sovereign Architect Studio™  
 **DAO:** MintProofDAO™ · LedgerProofDAO™  
 **Seal:** `436351437`  
-**License:** Apache-2.0 + Sovereign Addendum  
-**Status:** Open Standard Reference Implementation v1.0.0
+**License:** Apache-2.0 (Apache-2.0 old version).+ Sovereign Addendum  
+**Status:** Open Standard Reference Implementation v1.0.0(Proprietary new version see Licence.md).
 
 ---
 
